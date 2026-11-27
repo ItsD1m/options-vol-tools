@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Scan output / logs
+*.csv
+*.log
+scans/
+out/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets — never
+.env
+.env.*
+*.pem
+*.key
+credentials.*
